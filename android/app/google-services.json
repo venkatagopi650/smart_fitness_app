@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "250276417463",
+    "project_id": "smart-fitness-154dc",
+    "storage_bucket": "smart-fitness-154dc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:250276417463:android:38391b2b5c7b48da5a6232",
+        "android_client_info": {
+          "package_name": "com.example.smart_fitness"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC_qBN1xcKm_x8CJumyqLIb0qHAn7IJn5U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
